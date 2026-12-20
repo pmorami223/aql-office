@@ -29,4 +29,4 @@
 - `docs/media-production.md` — الفيديو والمحتوى (Higgsfield، Google Flow، التقويم).
 - `docs/tools-and-ids.md` — المعرّفات والروابط والأدوات المتصلة.
 - `docs/pending.md` — الأعمال المعلّقة.
-- `office-3d/` — مكتب الشركة ثلاثي الأبعاد (انسخ الكود المصدري هنا؛ انظر README).
+- `office/` — مكتب الشركة ثلاثي الأبعاد: `index.html` و`enhance.js` (الطبقة الواقعية) و`people.js` (الموظفون المتحركون) و`assets/` (انظر README).
