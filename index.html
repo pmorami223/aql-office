@@ -1,4 +1,149 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>عقل | AQL — المقر</title>
-<meta http-equiv="refresh" content="0; url=office/#office"></head>
-<body><p><a href="office/#office">الانتقال إلى مقر عقل</a></p></body></html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عقل | AQL — تسجيل الدخول</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="login/doha-wide.jpg" media="(min-width: 700px)">
+<style>
+:root{--navy:#0d224d;--navy2:#14284b;--gold:#c9a04e;--cream:#f7f3ec;--ink:#14284b;--err:#b3261e}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{font:16px/1.55 "Tajawal","Segoe UI",Tahoma,sans-serif;color:var(--cream);background:var(--navy) url(login/doha-wide.jpg) center/cover no-repeat fixed;min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);overflow-x:clip}
+@media (max-width:699px){body{background-image:url(login/doha-tall.jpg);background-attachment:scroll;grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{display:flex;flex-direction:column;justify-content:flex-end;padding:48px clamp(20px,5vw,72px);background:linear-gradient(to top,rgba(13,34,77,.78),rgba(13,34,77,0) 55%)}
+.hero h1{margin:0;font-size:clamp(34px,4.6vw,52px);line-height:1.05;font-weight:800;color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.hero p{margin:12px 0 0;max-width:34em;font-size:17px;color:#e9e3d6}
+@media (max-width:699px){.hero{display:none}}
+</style>
+</head>
+<body>
+<section class="hero" aria-hidden="true">
+  <h1>مقر «عقل»</h1>
+  <p>شركة يديرها فريق من الموظفين الافتراضيين بالذكاء الاصطناعي، من قلب الدوحة.</p>
+</section>
+
+<style>
+.panel{min-height:100svh;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(13,34,77,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-inline-start:1px solid rgba(201,160,78,.35)}
+@media (max-width:699px){.panel{background:linear-gradient(to bottom,rgba(13,34,77,.35),rgba(13,34,77,.92) 38%);align-items:flex-end;border:0}}
+.card{width:100%;max-width:380px}
+.brand{display:flex;flex-direction:column;align-items:center;gap:12px;margin-bottom:28px;text-align:center}
+.brand img{width:116px;height:116px;border-radius:22px;border:2px solid var(--gold);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.brand b{font-size:22px;letter-spacing:.02em}
+.brand span{font-size:14px;color:#cfc6b2}
+form{display:grid;gap:14px}
+label{display:grid;gap:6px;font-size:14px;color:#e9e3d6}
+input{font:inherit;font-size:16px;color:var(--ink);background:var(--cream);border:1.5px solid transparent;border-radius:12px;padding:12px 14px;min-height:48px}
+input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,160,78,.35)}
+.pw{position:relative}.pw input{width:100%;padding-inline-end:56px}
+.pw button{position:absolute;inset-inline-end:6px;top:50%;transform:translateY(-50%);min-height:36px;padding:0 10px;border:0;border-radius:8px;background:transparent;color:var(--navy2);font:inherit;font-size:13px;cursor:pointer}
+.pw button:focus-visible{outline:2px solid var(--gold)}
+.row{display:flex;align-items:center;gap:8px;font-size:14px;color:#e9e3d6}
+.row input{min-height:auto;width:18px;height:18px;accent-color:var(--gold)}
+.go{min-height:48px;border:0;border-radius:12px;background:var(--gold);color:var(--navy);font:inherit;font-size:17px;font-weight:700;cursor:pointer}
+.go:hover{background:#d6b066}.go:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.go:disabled{opacity:.6;cursor:default}
+.msg{min-height:1.4em;margin:0;font-size:14px;color:#ffb4ab}
+.note{margin:18px 0 0;font-size:13px;color:#b9b09c;text-align:center}
+.setup{border:1px dashed rgba(201,160,78,.6);border-radius:12px;padding:14px;margin-bottom:16px;font-size:14px;color:#e9e3d6}
+.setup h2{margin:0 0 6px;font-size:16px;color:var(--gold)}
+.out{display:none;margin-top:14px}
+.out pre{white-space:pre-wrap;word-break:break-all;background:rgba(0,0,0,.35);border-radius:10px;padding:10px;font-size:12.5px;direction:ltr;text-align:left;margin:6px 0}
+.copy{min-height:40px;border:1px solid var(--gold);border-radius:10px;background:transparent;color:var(--gold);font:inherit;font-size:14px;padding:0 14px;cursor:pointer}
+</style>
+<main class="panel">
+  <div class="card">
+    <div class="brand">
+      <img src="login/logo.jpg" alt="شعار عقل AQL" width="116" height="116">
+      <b>عقل | AQL</b>
+      <span>تسجيل الدخول إلى مقر الشركة</span>
+    </div>
+
+    <div class="setup" id="setup" hidden>
+      <h2>إعداد بيانات الدخول لأول مرة</h2>
+      اكتب اسم المستخدم وكلمة المرور التي تريدها، ثم اضغط «إنشاء البصمة». لا تُحفظ كلمة المرور في أي مكان؛ يُنتج منها سطر بصمة فقط.
+    </div>
+
+    <form id="f" autocomplete="on" novalidate>
+      <label>اسم المستخدم
+        <input id="u" name="username" autocomplete="username" required autocapitalize="none" spellcheck="false">
+      </label>
+      <label>كلمة المرور
+        <span class="pw"><input id="p" name="password" type="password" autocomplete="current-password" required><button type="button" id="eye" aria-label="إظهار كلمة المرور">إظهار</button></span>
+      </label>
+      <label class="row" id="rememberRow"><input type="checkbox" id="r"> تذكّرني على هذا الجهاز</label>
+      <p class="msg" id="msg" role="alert"></p>
+      <button class="go" id="go">دخول</button>
+    </form>
+
+    <div class="out" id="out">
+      أرسل هذا السطر إلى Claude ليضبط الدخول (لا يحتوي كلمة المرور):
+      <pre id="line"></pre>
+      <button type="button" class="copy" id="copy">نسخ السطر</button>
+    </div>
+
+    <p class="note">© عقل | AQL — Rami Media</p>
+  </div>
+</main>
+
+<script src="auth.js"></script>
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const A = window.AQL_AUTH || { user: "", hash: "" };
+  const setupMode = !A.user || !A.hash;
+  const KEY = "aql-auth";
+  const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, "0")).join("");
+  const digest = async (u, p) => hex(await crypto.subtle.digest("SHA-256", new TextEncoder().encode("aql-office:" + u.trim().toLowerCase() + ":" + p)));
+  const target = "office/#office";
+  const stored = () => { try { return sessionStorage.getItem(KEY) || localStorage.getItem(KEY); } catch (e) { return null; } };
+
+  if (!setupMode && stored() === A.hash) location.replace(target);
+
+  if (setupMode) {
+    $("setup").hidden = false; $("rememberRow").hidden = true;
+    $("go").textContent = "إنشاء البصمة";
+    $("p").autocomplete = "new-password";
+  }
+
+  $("eye").onclick = () => {
+    const show = $("p").type === "password";
+    $("p").type = show ? "text" : "password";
+    $("eye").textContent = show ? "إخفاء" : "إظهار";
+    $("eye").setAttribute("aria-label", show ? "إخفاء كلمة المرور" : "إظهار كلمة المرور");
+  };
+
+  let fails = 0;
+  $("f").addEventListener("submit", async e => {
+    e.preventDefault();
+    const u = $("u").value, p = $("p").value;
+    if (!u.trim() || !p) { $("msg").textContent = "أدخل اسم المستخدم وكلمة المرور."; return; }
+    if (!window.crypto || !crypto.subtle) { $("msg").textContent = "المتصفح لا يدعم التحقق الآمن. افتح الصفحة عبر https."; return; }
+    $("go").disabled = true; $("msg").textContent = "";
+    const h = await digest(u, p);
+    if (setupMode) {
+      if (p.length < 8) { $("msg").textContent = "اجعل كلمة المرور 8 أحرف على الأقل."; $("go").disabled = false; return; }
+      $("line").textContent = 'user: "' + u.trim().toLowerCase() + '", hash: "' + h + '"';
+      $("out").style.display = "block"; $("p").value = ""; $("go").disabled = false;
+      return;
+    }
+    if (u.trim().toLowerCase() === A.user.toLowerCase() && h === A.hash) {
+      try { ($("r").checked ? localStorage : sessionStorage).setItem(KEY, h); } catch (err) {}
+      location.replace(target);
+      return;
+    }
+    fails++;
+    $("p").value = "";
+    $("msg").textContent = "اسم المستخدم أو كلمة المرور غير صحيحة.";
+    setTimeout(() => { $("go").disabled = false; $("p").focus(); }, Math.min(8000, 600 * fails));
+  });
+
+  $("copy").onclick = () => navigator.clipboard?.writeText($("line").textContent).then(() => $("copy").textContent = "تم النسخ ✓", () => {});
+}
+</script>
+</body>
+</html>

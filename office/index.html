@@ -2,6 +2,9 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<script src="../auth.js"></script>
+<script>{const A=window.AQL_AUTH||{},K="aql-auth";let t=null;try{t=sessionStorage.getItem(K)||localStorage.getItem(K)}catch(e){}
+if(!A.hash||t!==A.hash){location.replace("../")}else{addEventListener("DOMContentLoaded",()=>{const h=document.querySelector("header");if(!h)return;const b=document.createElement("button");b.textContent="تسجيل الخروج";b.onclick=()=>{try{sessionStorage.removeItem(K);localStorage.removeItem(K)}catch(e){}location.replace("../")};h.appendChild(b)})}}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>مقر AI-Company — المكتب ثلاثي الأبعاد</title>
 <meta name="claude:search" content="لوحة قيادة وشركة افتراضية بمقر ثلاثي الأبعاد واقعي يضم موظفين من الذكاء الاصطناعي على مكاتبهم، مع محادثات واجتماعات وقائمة طلبات بانتظار الموافقة. يتجول المستخدم في المكتب، ويضغط على أي موظف ليحادثه أو يعقد معه اجتماعًا. يظهر أثاث وخامات واقعية وإطلالة على أفق المدينة من النوافذ. يشبه مكتبًا افتراضيًا أو لعبة محاكاة لإدارة شركة.">
