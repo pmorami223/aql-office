@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<script src="../auth.js"></script>
+<script src="../auth.js?v=2"></script>
 <script>{const A=window.AQL_AUTH||{},K="aql-auth";let t=null;try{t=sessionStorage.getItem(K)||localStorage.getItem(K)}catch(e){}
 if(!A.hash||t!==A.hash){location.replace("../")}else{addEventListener("DOMContentLoaded",()=>{const h=document.querySelector("header");if(!h)return;const b=document.createElement("button");b.textContent="تسجيل الخروج";b.onclick=()=>{try{sessionStorage.removeItem(K);localStorage.removeItem(K)}catch(e){}location.replace("../")};h.appendChild(b)})}}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
